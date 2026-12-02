@@ -1,7 +1,7 @@
 import os
 import requests
 
-FORM = "https://docs.google.com/forms/d/e/1FAIpQLScZEkaeaAIzYqqxoRFe0OmYUDlpOiAieLvMUg2fq1qqkAHTkQ/viewform"
+FORM = "https://docs.google.com/forms/d/e/1FAIpQLSeOV9K5lxplj-G8YciXvYOqiHPdCDoO7YVOrvOYUSm1W0JCCw/viewform"
 TOPIC = os.environ["NTFY_TOPIC"]
 
 r = requests.get(FORM, timeout=15, allow_redirects=True)
