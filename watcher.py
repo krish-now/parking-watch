@@ -18,3 +18,10 @@ if is_open:
     )
     with open(os.environ["GITHUB_OUTPUT"], "a") as f:
         f.write("open=true\n")
+else:
+    requests.post(
+        f"https://ntfy.sh/{TOPIC}",
+        data="Checked the parking form: still closed.".encode("utf-8"),
+        headers={"Title": "Parking form still closed", "Priority": "low"},
+        timeout=15,
+    )
